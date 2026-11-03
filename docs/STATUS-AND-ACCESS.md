@@ -3,10 +3,16 @@
 ## Three separate version lines
 
 1. The official website documents the broader public foundation and private Core Runtime development programme, with explicit roadmap labels.
-2. Single-user workspace packages have their own private-beta application line. The expanded catalog integration targets Windows **0.1.16**, not the platform's stable 1.0 release.
+2. Single-user workspace packages have their own private-beta application line. The workspace private-beta package is **0.1.16** for Windows x64 and Apple Silicon macOS 14 or later; this is separate from the broader platform release line.
 3. Independent content snapshot **2026.11.03.3** defines 536 roles, 50 specialist presets, 1,361 tasks and 204 styles for compatible builds.
 
 NotzUp has a separate released product line and platform-specific channels. Catalog counts are definitions, not concurrent workers or universal device passes.
+
+## Native package scope
+
+Windows and Apple Silicon macOS share the 0.1.16 workspace interface, footer links, agent hierarchy, teams, tasks, creative directions, manual catalog sync and document exports. Each uses its native hardware backend. Native Mac acceptance verified CPU inference, Apple M2 Metal offload, speech-fixture inference, branded document readback and keyless update/data preservation.
+
+Adaptive expert streaming is experimental on Windows and unavailable on the supported macOS baseline in this release. Standard Mac Metal acceleration is available. The Mac app is ad-hoc signed; Developer ID signing/notarization, Intel builds, physical microphone capture and a cold desktop-GUI launch were not verified. Catalog counts do not establish model qualification; the full quality gate still applies on each device.
 
 ## Exclusive preview process
 
