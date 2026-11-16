@@ -63,6 +63,7 @@ Snapshot **2026.11.03.3** targets compatible private-beta builds. Counts are def
 | [Benchmark](https://github.com/vpicciuolo/oyyo-benchmark) | Evaluation, qualification and reproducibility methodology |
 | [SDK](https://github.com/vpicciuolo/oyyo-sdk) | Public developer interfaces and integration documentation |
 | [NotzUp](https://github.com/vpicciuolo/oyyo-notzup) | The first usable OYYO-powered capture and knowledge app, with platform-specific availability |
+| [Trade Signals](https://github.com/vpicciuolo/oyyo-trade-signals) | Customer market-intelligence workspace; coordinated agents, signal/model contract, connectors, versioning, guides and FAQ |
 
 Validated catalogs can be synced manually and cached locally in compatible builds. Catalog content does not install executable tools or model weights. [Explore the repository map](docs/REPOSITORIES.md).
 
