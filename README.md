@@ -23,6 +23,7 @@ This is the **main public OYYO documentation hub**: product guides, private-beta
 | Your question | Guide |
 | --- | --- |
 | What can I do with OYYO? | [Workspace](docs/WORKSPACE.md) |
+| How can an organization manage people, resources and approvals? | [Enterprise controls overview](docs/WORKSPACE.md#enterprise-controls) |
 | How does a request become useful work? | [Request flow](docs/HOW-IT-WORKS.md) |
 | How do agents, subagents and teams collaborate? | [Specialist structure](docs/AGENTS-TEAMS-LIBRARY.md) |
 | What stays local, and what needs permission? | [Privacy and boundaries](docs/PRIVACY-CONTROLS-BOUNDARIES.md) |
