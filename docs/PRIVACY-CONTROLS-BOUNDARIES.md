@@ -6,6 +6,10 @@
 
 The documented meeting-note path uses local-only processing. If a local model is unavailable, it needs local setup rather than a silent connected fallback. Other requests follow their selected route and appropriate context-sharing authorisation.
 
+## Who can use a shared resource?
+
+The enterprise preview illustrates how groups can share access to a workspace while each role has its own responsibilities. A contributor might prepare a document, a reviewer might approve it, and a publisher might share it externally. An organization can use this model to plan access and oversight.
+
 ## Reading is not writing
 
 Reading a document does not grant permission to edit it. Drafting an email does not grant permission to send it. A suggested command is not a completed test. Tools have their own capability boundaries and consequential actions can require approval.
